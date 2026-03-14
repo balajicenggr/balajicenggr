@@ -33,6 +33,7 @@
 ### Electronics
 - VLSI
 - Proteus
+- Microcontrollers
 
 ### Engineering Tools
 - MATLAB
