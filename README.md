@@ -1,7 +1,7 @@
-# 👋 Hello, I'm Balaji C
+# Hello, I'm Balaji C
 
 
-## 🚀 Skills
+##  Skills
 
 ### Programming Languages
 - Python
