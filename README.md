@@ -1,16 +1,49 @@
-## Hi there 👋
+# 👋 Hello, I'm Balaji C
 
-<!--
-**balajicenggr/balajicenggr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+## 🚀 Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Programming Languages
+- Python
+- C Programming
+- SQL
+
+### AI / Machine Learning
+- Machine Learning
+- Data Science
+- Computer Vision
+- OpenCV
+- Scikit-learn
+- Pandas
+- NumPy
+
+### Backend Development
+- FastAPI
+- Pydantic
+- REST API Development
+- n8n Automation
+
+### Robotics & IoT
+- ROS (Robot Operating System)
+- Robotics Fundamentals
+- Sensors & Actuators
+- IoT Systems
+- PLC Programming
+
+### Electronics
+- VLSI
+- Proteus
+
+### Engineering Tools
+- MATLAB
+- SolidWorks
+- AutoCAD
+
+### Web Development
+- HTML
+- CSS
+
+### Systems & Cloud
+- Cloud Computing
+- Operating Systems
+- DBMS
